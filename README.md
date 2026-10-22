@@ -1,6 +1,6 @@
 # Olá, sou o Luan Feitosa! 👋
 
-Estudante de **Análise e Desenvolvimento de Sistemas** focado no desenvolvimento de software (Backend e Frontend). Possuo experiência prévia como Desenvolvedor Júnior na VibeCem e atualmente atuo como eletricista de veículos comerciais (VW Caminhões e Ônibus) na Mandacaru Motor Ltda, aliando raciocínio lógico e diagnóstico técnico ao desenvolvimento de sistemas
+Estudante de **Análise e Desenvolvimento de Sistemas** focado no desenvolvimento de software (Backend e Frontend). Possuo experiência prévia como Desenvolvedor Júnior na VibeCem e atualmente atuo como eletricista de veículos comerciais (VW Caminhões e Ônibus) na Mandacaru Motor Ltda, aliando raciocínio lógico e diagnóstico técnico ao desenvolvimento de sistemas.
 
 📍 **Localização:** Caruaru - PE, Brasil  
 📫 **Contato:** [luansantos26@outlook.com](mailto:luansantos26@outlook.com)
