@@ -12,13 +12,13 @@
 ## 🎮 Ficha do jogador
 
 ```yaml
-jogador:    Luan Feitosa
-classe:     Desenvolvedor Back-end (Java)
-origem:     Eletricista de caminhões VW, mestre em diagnóstico de chicote e módulo
-habilidade: Isolar o defeito, testar a hipótese e resolver. No caminhão e no código.
-guilda:     Análise e Desenvolvimento de Sistemas
-xp_anterior: Desenvolvedor Júnior na VibeCem
-missão_atual: Plano de 24 semanas de Java, 1 commit por dia
+jogador:       Luan Feitosa
+classe:        Desenvolvedor Back-end (Java)
+profissão:     Eletricista de caminhões e ônibus Volkswagen (Mandacaru Motor)
+habilidade:    Diagnóstico elétrico. Isolar o defeito, testar a hipótese e resolver.
+formação:      Análise e Desenvolvimento de Sistemas
+experiência:   Desenvolvedor Júnior na VibeCem
+missão_atual:  Plano de 24 semanas de Java, com 1 commit por dia
 ```
 
 ## 📊 Linguagens que mais uso
@@ -27,25 +27,25 @@ missão_atual: Plano de 24 semanas de Java, 1 commit por dia
   <img src="assets/linguagens.svg" alt="Linguagens que mais uso nos últimos 12 meses" width="495" />
 </p>
 
-## 🕹️ Missões concluídas (projetos que funcionam)
+## 🕹️ Missões concluídas (projetos)
 
 | | Projeto | O que é | Stack |
 |:-:|---|---|---|
 | 🍻 | **Stock4event (QuickStock)**<br>[API](https://github.com/LuanSantos26/Stock4Event-BackEnd) · [App](https://github.com/LuanSantos26/Stock4Event-FrontEnd) | Liga distribuidoras de bebidas a bares, barracas e quiosques de eventos: catálogo, carrinho, pedidos e quiosques | Java 17, Spring Boot 3.4, PostgreSQL, JWT, Swagger · React Native, Expo |
-| 🚛 | **Oficina Pro**<br>[Front](https://github.com/LuanSantos26/Front_Grenciamento_OfficinaMecanica) · [API](https://github.com/LuanSantos26/Gerenciador_Oficina) | Gestão de oficina de caminhões: recepção do veículo em 7 passos, checklist, fotos, assinatura e ordens de serviço | React 19, TypeScript, Vite · Java, Spring Boot, JPA |
+| 🚛 | **Oficina Pro**<br>[Front](https://github.com/LuanSantos26/Front_Grenciamento_OfficinaMecanica) · [API](https://github.com/LuanSantos26/Gerenciador_Oficina) (em ajuste) | Gestão de oficina de caminhões: recepção do veículo em 7 passos, checklist, fotos, assinatura e ordens de serviço | React 19, TypeScript, Vite · Java, Spring Boot, JPA |
 | 🔎 | **[Buscador de perfis do GitHub](https://github.com/LuanSantos26/github-dev-profile)** | Busca um usuário na API do GitHub e lista os repositórios por estrelas | Angular 17, TypeScript |
 | 🌐 | **[Sitara](https://github.com/LuanSantos26/projeto-framework)** | Site institucional de uma empresa de análise de sistemas, com chatbot | React, TypeScript, Vite, Tailwind |
-| 📘 | **[estudos-java](https://github.com/LuanSantos26/estudos-java)** | Meu diário de treino em Java, atualizado todo dia | Java 21 |
+| 📘 | **[estudos-java](https://github.com/LuanSantos26/estudos-java)** | Meu diário de estudos em Java, atualizado todo dia | Java 21 |
 
 ## 🗺️ Campanha atual: Java do zero ao back-end (24 semanas)
 
 ```text
-XP  [██░░░░░░░░░░░░░░░░░░░░░░] Semana 1 de 24
+XP  [█░░░░░░░░░░░░░░░░░░░░░░░] Semana 1 de 24
 
-✅ Fase 1  Java básico e POO                 ⬜ Fase 4  Docker
-⏳ Fase 2  Coleções, exceções, JUnit         ⬜ Fase 5  Spring Security e JWT
-⬜ Fase 3  SQL e Spring Boot (API REST)      ⬜ Fase 6  Microsserviços
-                                             🏁 Fase 7  Portfólio e vagas
+⏳ Fase 1  Java básico e POO                 ⬜ Fase 5  Spring Security e JWT
+⬜ Fase 2  Coleções, exceções e JUnit        ⬜ Fase 6  Microsserviços
+⬜ Fase 3  SQL e Spring Boot (API REST)      🏁 Fase 7  Portfólio e vagas
+⬜ Fase 4  Docker
 ```
 
 ## 🧰 Inventário

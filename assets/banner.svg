@@ -42,7 +42,7 @@
     <g transform="translate(0 175)"><rect class="chao" y="-20" width="900" height="100" fill="url(#grade)"/></g>
     <rect y="174" width="900" height="2" fill="#ff2bd6" opacity=".8"/>
     <text class="px" x="40" y="44" fill="#21d4fd" font-size="14">1UP</text>
-    <text class="px" x="40" y="64" fill="#fff" font-size="14">LV. 24</text>
+    <text class="px" x="40" y="64" fill="#fff" font-size="14">STAGE 1/24</text>
     <text class="px" x="860" y="44" fill="#ffd60a" font-size="14" text-anchor="end">HI-SCORE</text>
     <text class="px" x="860" y="64" fill="#fff" font-size="14" text-anchor="end">JAVA 21</text>
     <text class="px" x="450" y="92" font-size="40" text-anchor="middle" fill="url(#neon)" filter="url(#brilho)">LUAN FEITOSA</text>
