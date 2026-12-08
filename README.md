@@ -31,8 +31,8 @@ Sistema para oficina de linha pesada: clientes, veículos, equipe técnica e ord
 #### 🔎 [Buscador de perfis do GitHub](https://github.com/LuanSantos26/github-dev-profile)
 App em Angular 17 que consulta a API do GitHub: busca um usuário, mostra o perfil e lista os repositórios ordenados por estrelas.
 
-#### 🍹 [QuickBar](https://github.com/LuanSantos26/QuickBar)
-Aplicativo mobile em React Native + Expo feito em grupo na Uninassau, para as matérias de Back-end, Banco de Dados e Dispositivos Móveis.
+#### 🌐 [Sitara: site institucional](https://github.com/LuanSantos26/projeto-framework)
+Landing page de uma empresa de análise de sistemas, feita em React + TypeScript + Vite + Tailwind (shadcn/ui), com seções de serviços, contato e chatbot.
 
 #### 📘 [estudos-java](https://github.com/LuanSantos26/estudos-java)
 Meu diário de estudos em Java, com exercícios e desafios do básico à POO. Atualizado todo dia.
@@ -47,6 +47,12 @@ Meu diário de estudos em Java, com exercícios e desafios do básico à POO. At
 ⏳ Operadores e if/else                 ⬜ Docker e Spring Security (JWT)
                                         ⬜ Microsserviços
 ```
+
+### 📊 Linguagens que mais uso
+
+<img src="assets/linguagens.svg" alt="Linguagens mais usadas no último ano" />
+
+<sub>Calculado a partir dos meus repositórios atualizados nos últimos 12 meses. Atualiza sozinho toda semana.</sub>
 
 ### 🛠️ Tecnologias
 
