@@ -27,15 +27,39 @@ missão_atual:  Plano de 24 semanas de Java, com 1 commit por dia
   <img src="assets/linguagens.svg" alt="Todas as linguagens que já usei nos meus repositórios" width="495" />
 </p>
 
-## 🕹️ Missões concluídas (projetos)
+## 🕹️ Missões concluídas
 
-| | Projeto | O que é | Stack |
-|:-:|---|---|---|
-| 🍻 | **Stock4event (QuickStock)**<br>[API](https://github.com/LuanSantos26/Stock4Event-BackEnd) · [App](https://github.com/LuanSantos26/Stock4Event-FrontEnd) | Liga distribuidoras de bebidas a bares, barracas e quiosques de eventos: catálogo, carrinho, pedidos e quiosques | Java 17, Spring Boot 3.4, PostgreSQL, JWT, Swagger · React Native, Expo |
-| 🚛 | **Oficina Pro**<br>[Front](https://github.com/LuanSantos26/Front_Grenciamento_OfficinaMecanica) · [API](https://github.com/LuanSantos26/Gerenciador_Oficina) (em ajuste) | Gestão de oficina de caminhões: recepção do veículo em 7 passos, checklist, fotos, assinatura e ordens de serviço | React 19, TypeScript, Vite · Java, Spring Boot, JPA |
-| 🔎 | **[Buscador de perfis do GitHub](https://github.com/LuanSantos26/github-dev-profile)** | Busca um usuário na API do GitHub e lista os repositórios por estrelas | Angular 17, TypeScript |
-| 🌐 | **[Sitara](https://github.com/LuanSantos26/projeto-framework)** | Site institucional de uma empresa de análise de sistemas, com chatbot | React, TypeScript, Vite, Tailwind |
-| 📘 | **[estudos-java](https://github.com/LuanSantos26/estudos-java)** | Meu diário de estudos em Java, atualizado todo dia | Java 21 |
+> Projetos que eu construí e que funcionam de verdade. Clique no nome pra ver o código.
+
+### 🍻 Stock4event: estoque de bebidas para eventos
+Sabe aquela correria de bar e barraca em dia de festa, faltando bebida? Criei um app que conecta as **distribuidoras de bebidas** com **quem vende em eventos**. O comerciante vê o catálogo, monta o carrinho e faz o pedido pelo celular, e a distribuidora acompanha as vendas e os quiosques.
+
+🎯 **Missões:** [servidor (API)](https://github.com/LuanSantos26/Stock4Event-BackEnd) · [aplicativo de celular](https://github.com/LuanSantos26/Stock4Event-FrontEnd)<br>
+🧰 **Feito com:** <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" title="Java" width="26" height="26" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring Boot" title="Spring Boot" width="26" height="26" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="26" height="26" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" width="26" height="26" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="26" height="26" /> Java, Spring Boot, PostgreSQL, login com JWT e app em React Native
+
+### 🚛 Oficina Pro: a oficina de caminhões no computador
+Esse nasceu do meu dia a dia. É um sistema para oficina de linha pesada: o caminhão chega, o recepcionista faz a entrada em 7 passos (checklist, pneus, avarias, **fotos** e assinatura do cliente) e tudo vira ordem de serviço.
+
+🎯 **Missões:** [tela do sistema](https://github.com/LuanSantos26/Front_Grenciamento_OfficinaMecanica) · [servidor (API)](https://github.com/LuanSantos26/Gerenciador_Oficina) _(em ajuste)_<br>
+🧰 **Feito com:** <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" width="26" height="26" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="26" height="26" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" alt="Vite" title="Vite" width="26" height="26" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" title="Java" width="26" height="26" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring Boot" title="Spring Boot" width="26" height="26" /> React, TypeScript e Java com Spring Boot
+
+### 🔎 Buscador de perfis do GitHub
+Digite o nome de qualquer dev e veja o perfil dele e os repositórios, dos mais estrelados para os menos.
+
+🎯 **Missão:** [ver o projeto](https://github.com/LuanSantos26/github-dev-profile)<br>
+🧰 **Feito com:** <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" alt="Angular" title="Angular" width="26" height="26" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="26" height="26" /> Angular e TypeScript
+
+### 🌐 Sitara: site de empresa
+Site completo de uma empresa de tecnologia, com página de serviços, formulário de contato e até um chatbot.
+
+🎯 **Missão:** [ver o projeto](https://github.com/LuanSantos26/projeto-framework)<br>
+🧰 **Feito com:** <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" width="26" height="26" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="26" height="26" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" alt="Vite" title="Vite" width="26" height="26" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="26" height="26" /> React, TypeScript, Vite e Tailwind
+
+### 📘 estudos-java: meu treino diário
+Onde eu registro cada passo da minha jornada em Java, do primeiro "Olá, mundo" em diante. Tem commit novo todo dia.
+
+🎯 **Missão:** [ver o projeto](https://github.com/LuanSantos26/estudos-java)<br>
+🧰 **Feito com:** <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" title="Java" width="26" height="26" /> Java 21
 
 ## 🗺️ Campanha atual: Java do zero ao back-end (24 semanas)
 
