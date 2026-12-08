@@ -14,16 +14,30 @@
 - Trabalho como **eletricista de veículos comerciais** (VW Caminhões e Ônibus). Diagnosticar defeito em chicote e módulo me ensinou a pensar como quem depura código: isolar o problema, testar hipótese, resolver.
 - Curso **Análise e Desenvolvimento de Sistemas** e já atuei como **Desenvolvedor Júnior** na VibeCem.
 - Hoje estou focado em **Java e back-end**, seguindo um plano de estudos de 24 semanas com um commit por dia.
-- Meu objetivo: construir sistemas que resolvam problemas reais de oficina, começando por um **sistema de ordens de serviço para oficina de caminhões**.
+- Gosto de construir sistemas que resolvem problemas reais, como estoque para eventos e gestão de oficina de caminhões.
 
-### 🚀 Projetos
+### 🚀 Projetos em destaque
 
-| Projeto | Descrição | Status |
-|---|---|---|
-| [estudos-java](https://github.com/LuanSantos26/estudos-java) | Meu diário de estudos em Java: exercícios, desafios e anotações, do básico à POO | 🟢 Em andamento |
-| Sistema de OS para oficina | Cadastro de veículos, clientes e ordens de serviço. Começa no console e vira API REST com Spring Boot | 🟡 Planejado |
+#### 🍻 Stock4event (QuickStock)
+App que liga distribuidoras de bebidas a quem compra para eventos (bares, barracas, quiosques e organizadores), com perfis de cliente e fornecedor, catálogo, carrinho, pedidos e quiosques.
+- **[Back-end](https://github.com/LuanSantos26/Stock4Event-BackEnd)**: API REST em Java 17 + Spring Boot 3.4 + PostgreSQL, autenticação JWT, Swagger e documentação de arquitetura e banco.
+- **[App mobile](https://github.com/LuanSantos26/Stock4Event-FrontEnd)**: React Native + Expo + TypeScript.
 
-### 🗺️ Trilha de estudos
+#### 🚛 Oficina Pro: gerenciador de oficina de caminhões
+Sistema para oficina de linha pesada: clientes, veículos, equipe técnica e ordens de serviço.
+- **[Back-end](https://github.com/LuanSantos26/Gerenciador_Oficina)**: API REST em Java 17 + Spring Boot (Web, Data JPA, Validation) + Lombok + Maven.
+- **[Front-end](https://github.com/LuanSantos26/Front_Grenciamento_OfficinaMecanica)**: React 19 + TypeScript + Vite, com recepção do veículo em 7 passos, checklist, fotos e assinatura. Roda em modo demonstração ou ligado à API.
+
+#### 🔎 [Buscador de perfis do GitHub](https://github.com/LuanSantos26/github-dev-profile)
+App em Angular 17 que consulta a API do GitHub: busca um usuário, mostra o perfil e lista os repositórios ordenados por estrelas.
+
+#### 🍹 [QuickBar](https://github.com/LuanSantos26/QuickBar)
+Aplicativo mobile em React Native + Expo feito em grupo na Uninassau, para as matérias de Back-end, Banco de Dados e Dispositivos Móveis.
+
+#### 📘 [estudos-java](https://github.com/LuanSantos26/estudos-java)
+Meu diário de estudos em Java, com exercícios e desafios do básico à POO. Atualizado todo dia.
+
+### 🗺️ Trilha atual: aprofundando Java do zero (24 semanas)
 
 ```
 [████░░░░░░░░░░░░░░░░] Semana 1 de 24
@@ -36,25 +50,31 @@
 
 ### 🛠️ Tecnologias
 
-**Foco atual**
+**Back-end**
 
-![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![IntelliJ](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellij-idea&logoColor=white)
-
-**Próximos passos**
-
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
 
-**Já tive contato**
+**Front-end e mobile**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+
+**Ferramentas e outras linguagens**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![IntelliJ](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellij-idea&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+
+**Próximos passos:** Docker, testes com JUnit e microsserviços.
 
 ### 🎓 Certificações
 
