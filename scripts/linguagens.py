@@ -1,11 +1,11 @@
 """Gera assets/linguagens.svg: cartão com logo, barra e porcentagem de cada
-linguagem usada nos repositórios atualizados nos últimos 12 meses."""
+linguagem já usada em todos os repositórios (histórico total)."""
 import base64, json, os, urllib.request
-from datetime import datetime, timedelta, timezone
 
 USER = os.environ.get("GH_USER", "LuanSantos26")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
-IGNORAR = {"HTML", "CSS", "SCSS", "Jupyter Notebook", "Batchfile", "Shell", "Dockerfile", "Procfile"}
+IGNORAR = {"Batchfile", "Procfile", "Dockerfile"}
+MAX = 10
 # linguagem: (cor, ícone do devicon)
 INFO = {
     "Java": ("#E76F00", "java/java-original.svg"),
@@ -18,6 +18,14 @@ INFO = {
     "PLpgSQL": ("#336791", "postgresql/postgresql-original.svg"),
     "Go": ("#00ADD8", "go/go-original.svg"),
     "PHP": ("#777BB4", "php/php-original.svg"),
+    "HTML": ("#E34F26", "html5/html5-original.svg"),
+    "CSS": ("#1572B6", "css3/css3-original.svg"),
+    "SCSS": ("#CC6699", "sass/sass-original.svg"),
+    "Shell": ("#89E051", "bash/bash-original.svg"),
+    "Jupyter Notebook": ("#F37626", "jupyter/jupyter-original.svg"),
+    "Dart": ("#0175C2", "dart/dart-original.svg"),
+    "C": ("#A8B9CC", "c/c-original.svg"),
+    "C++": ("#00599C", "cplusplus/cplusplus-original.svg"),
 }
 ICONES = "https://raw.githubusercontent.com/devicons/devicon/master/icons/"
 FONTE = 'font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif"'
@@ -41,7 +49,6 @@ def icone(lang):
         return None
 
 
-limite = datetime.now(timezone.utc) - timedelta(days=365)
 repos, page = [], 1
 while True:
     lote = json.loads(baixar(f"https://api.github.com/users/{USER}/repos?per_page=100&page={page}&type=owner"))
@@ -54,14 +61,15 @@ total = {}
 for r in repos:
     if r["fork"] or r["name"].lower() == USER.lower():
         continue
-    if datetime.fromisoformat(r["pushed_at"].replace("Z", "+00:00")) < limite:
-        continue
     for lang, n in json.loads(baixar(r["languages_url"])).items():
         if lang not in IGNORAR:
             total[lang] = total.get(lang, 0) + n
 
 soma = sum(total.values()) or 1
-top = sorted(total.items(), key=lambda x: -x[1])[:6]
+ordem = sorted(total.items(), key=lambda x: -x[1])
+top = ordem[:MAX]
+if len(ordem) > MAX:
+    top.append(("Outras", sum(n for _, n in ordem[MAX:])))
 maior = top[0][1] if top else 1
 
 W, LINHA, TOPO = 495, 44, 62
@@ -70,8 +78,8 @@ s = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox=
      '<style>.bar{animation:cresce 1s ease-out forwards;transform-origin:left;transform:scaleX(0)}'
      '@keyframes cresce{to{transform:scaleX(1)}}</style>',
      f'<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="10" fill="#0d1117" stroke="#30363d"/>',
-     f'<text x="24" y="38" fill="#e6edf3" {FONTE} font-size="18" font-weight="700">💻 Linguagens que mais uso</text>',
-     f'<text x="{W-24}" y="38" fill="#7d8590" {FONTE} font-size="12" text-anchor="end">últimos 12 meses</text>']
+     f'<text x="24" y="38" fill="#e6edf3" {FONTE} font-size="18" font-weight="700">💻 Linguagens que já usei</text>',
+     f'<text x="{W-24}" y="38" fill="#7d8590" {FONTE} font-size="12" text-anchor="end">todos os repositórios</text>']
 BX, BW = 150, W - 150 - 80
 for i, (lang, n) in enumerate(top):
     y = TOPO + i * LINHA

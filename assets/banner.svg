@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Luan Feitosa - Player 1 - Back-end Java Developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Luan Feitosa Santos - Player 1 - Back-end Java Developer">
   <defs>
     <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b0221"/><stop offset="1" stop-color="#1a0b3d"/>
@@ -45,7 +45,7 @@
     <text class="px" x="40" y="64" fill="#fff" font-size="14">STAGE 1/24</text>
     <text class="px" x="860" y="44" fill="#ffd60a" font-size="14" text-anchor="end">HI-SCORE</text>
     <text class="px" x="860" y="64" fill="#fff" font-size="14" text-anchor="end">JAVA 21</text>
-    <text class="px" x="450" y="92" font-size="40" text-anchor="middle" fill="url(#neon)" filter="url(#brilho)">LUAN FEITOSA</text>
+    <text class="px" x="450" y="92" font-size="38" text-anchor="middle" fill="url(#neon)" filter="url(#brilho)">LUAN FEITOSA SANTOS</text>
     <text class="px digita" x="450" y="128" font-size="16" text-anchor="middle" fill="#e6edf3">PLAYER 1 · BACK-END JAVA DEV</text>
     <text class="px pisca" x="450" y="160" font-size="13" text-anchor="middle" fill="#ffd60a">▶ PRESS START ◀</text>
     <g class="nave" fill="#39ff14">

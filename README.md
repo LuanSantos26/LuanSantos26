@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Luan Feitosa · Player 1 · Back-end Java Dev" width="100%" />
+  <img src="assets/banner.svg" alt="Luan Feitosa Santos · Player 1 · Back-end Java Dev" width="100%" />
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 ## 🎮 Ficha do jogador
 
 ```yaml
-jogador:       Luan Feitosa
+jogador:       Luan Feitosa Santos
 classe:        Desenvolvedor Back-end (Java)
 profissão:     Eletricista de caminhões e ônibus Volkswagen (Mandacaru Motor)
 habilidade:    Diagnóstico elétrico. Isolar o defeito, testar a hipótese e resolver.
@@ -21,10 +21,10 @@ experiência:   Desenvolvedor Júnior na VibeCem
 missão_atual:  Plano de 24 semanas de Java, com 1 commit por dia
 ```
 
-## 📊 Linguagens que mais uso
+## 📊 Linguagens que já usei
 
 <p align="center">
-  <img src="assets/linguagens.svg" alt="Linguagens que mais uso nos últimos 12 meses" width="495" />
+  <img src="assets/linguagens.svg" alt="Todas as linguagens que já usei nos meus repositórios" width="495" />
 </p>
 
 ## 🕹️ Missões concluídas (projetos)
