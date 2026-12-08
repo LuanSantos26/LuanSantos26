@@ -114,9 +114,9 @@ XP  [█░░░░░░░░░░░░░░░░░░░░░░░] S
 ## 🏆 Conquistas
 
 <p>
-  <a href="https://on.fiap.com.br/local/nanocourses/gerar_certificado.php?chave=e3e6da5e55e50b7884e5a02a065df722&action=view"><img src="https://img.shields.io/badge/FIAP-Java_Foundations-ED145B?style=for-the-badge&logo=openjdk&logoColor=white" alt="Certificado FIAP Java Foundations" /></a>
-  <a href="https://github.com/LuanSantos26?tab=achievements"><img src="https://img.shields.io/badge/GitHub-Pull_Shark-1f6feb?style=for-the-badge&logo=github" alt="Pull Shark" /></a>
-  <a href="https://github.com/LuanSantos26?tab=achievements"><img src="https://img.shields.io/badge/GitHub-Quickdraw-f78166?style=for-the-badge&logo=github" alt="Quickdraw" /></a>
+  <a href="https://on.fiap.com.br/local/nanocourses/gerar_certificado.php?chave=e3e6da5e55e50b7884e5a02a065df722&action=view"><img src="assets/conquistas/fiap.svg" alt="Certificado FIAP Java Foundations" width="270" /></a>
+  <a href="https://github.com/LuanSantos26?tab=achievements"><img src="assets/conquistas/pull-shark.svg" alt="Conquista Pull Shark" width="270" /></a>
+  <a href="https://github.com/LuanSantos26?tab=achievements"><img src="assets/conquistas/quickdraw.svg" alt="Conquista Quickdraw" width="270" /></a>
 </p>
 
 ## 🐍 Cobrinha dos commits
